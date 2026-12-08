@@ -7,3 +7,7 @@ This SQL fixture uses the actual E.28 2.x template_write API, with receiving che
 The native APEX source seed derives from E.29 v1.2.0 as stated in BASELINE.md. Primary E.30 releases demonstrate native SQLcl packaging/deployment; fresh E30_MIGRATION evidence in the progress repository replays actual Foundation/Hello/World component2.0.0 packages. Repository training tags, fixture line, component contract and SQLcl package versions have separate meanings.
 
 Git owns ancestry, GitHub owns PR checks and SQLcl PROJECT owns native delivery. See APEX_CICD progress/E.30 for the requirement checklist, exact receipts, screenshots and full handover.
+
+![PR workflow](docs/pr-workflow.png)
+
+![Branching model](docs/branching-model.png)
