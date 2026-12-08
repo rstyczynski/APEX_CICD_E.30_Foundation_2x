@@ -7,5 +7,6 @@ alter session set current_schema=E27_CI;
 @sql/install.sql
 @tests/common.sql
 @tests/contract.sql
-prompt E27_COMPLETE
+@tests/transfer.sql
+prompt E30_COMPLETE
 exit
